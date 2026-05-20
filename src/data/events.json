@@ -1,0 +1,137 @@
+{
+  "halls": [
+    {
+      "id": "zaal-1",
+      "name": "Zaal 1 · IMAX",
+      "type": "IMAX · Dolby Atmos",
+      "rows": [
+        { "label": "A", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "B", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "C", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "D", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "E", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "F", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "G", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] },
+        { "label": "H", "slots": [1, 2, 3, 4, 5, 6, 0, 7, 8, 9, 10, 11, 12] }
+      ]
+    },
+    {
+      "id": "zaal-2",
+      "name": "Zaal 2 · Premium",
+      "type": "Premium · Surround Sound",
+      "rows": [
+        { "label": "A", "slots": [1, 2, 3, 4, 5, 0, 6, 7, 8, 9, 10] },
+        { "label": "B", "slots": [1, 2, 3, 4, 5, 0, 6, 7, 8, 9, 10] },
+        { "label": "C", "slots": [1, 2, 3, 4, 5, 0, 6, 7, 8, 9, 10] },
+        { "label": "D", "slots": [1, 2, 3, 4, 5, 0, 6, 7, 8, 9, 10] },
+        { "label": "E", "slots": [1, 2, 3, 4, 5, 0, 6, 7, 8, 9, 10] },
+        { "label": "F", "slots": [1, 2, 3, 4, 5, 0, 6, 7, 8, 9, 10] }
+      ]
+    },
+    {
+      "id": "zaal-3",
+      "name": "Zaal 3 · Holo-projectie",
+      "type": "Holo-projectie · Dolby Atmos",
+      "rows": [
+        { "label": "A", "slots": [1, 2, 3, 0, 4, 5, 6, 7, 8] },
+        { "label": "B", "slots": [1, 2, 3, 0, 4, 5, 6, 7, 8] },
+        { "label": "C", "slots": [1, 2, 3, 0, 4, 5, 6, 7, 8] },
+        { "label": "D", "slots": [1, 2, 3, 0, 4, 5, 6, 7, 8] },
+        { "label": "E", "slots": [1, 2, 3, 0, 4, 5, 6, 7, 8] }
+      ]
+    }
+  ],
+  "screenings": [
+    {
+      "id": "scr-001",
+      "title": "De Slag om Geonosis",
+      "subtitle": "Seizoen 1 · Arc 1-2",
+      "season": 1,
+      "dateTime": "2026-05-21T19:00:00",
+      "hallId": "zaal-2",
+      "posterUrl": "/afbeeldingen/season 1.jpg",
+      "price": 12,
+      "takenSeats": ["A1", "A2", "B3", "B4", "C5", "D1", "D2"],
+      "totalSeats": 60,
+      "category": "marathon"
+    },
+    {
+      "id": "scr-002",
+      "title": "Geonosis Valt Opnieuw",
+      "subtitle": "Seizoen 2 · Arc 5-7",
+      "season": 2,
+      "dateTime": "2026-05-23T19:30:00",
+      "hallId": "zaal-1",
+      "posterUrl": "/afbeeldingen/season 2.jpg",
+      "price": 15,
+      "takenSeats": ["A1", "A2", "A3", "B1", "B2", "C5", "D10", "D11"],
+      "totalSeats": 96,
+      "category": "marathon"
+    },
+    {
+      "id": "scr-003",
+      "title": "De Nachtschimmen",
+      "subtitle": "Seizoen 3 · Nightsisters Arc",
+      "season": 3,
+      "dateTime": "2026-05-26T20:00:00",
+      "hallId": "zaal-3",
+      "posterUrl": "/afbeeldingen/season 3.jpg",
+      "price": 14,
+      "takenSeats": ["A1", "B4", "C2", "D5", "E3"],
+      "totalSeats": 40,
+      "category": "special"
+    },
+    {
+      "id": "scr-004",
+      "title": "Umbara: Schaduwplaneet",
+      "subtitle": "Seizoen 4 · Umbara Arc",
+      "season": 4,
+      "dateTime": "2026-05-22T19:00:00",
+      "hallId": "zaal-2",
+      "posterUrl": "/afbeeldingen/season 4.jpg",
+      "price": 14,
+      "takenSeats": ["A1", "A2", "B3", "B4", "B5", "C1", "C2", "D6", "D7", "E3", "F1", "F2"],
+      "totalSeats": 60,
+      "category": "marathon"
+    },
+    {
+      "id": "scr-005",
+      "title": "Mandalore Brandt",
+      "subtitle": "Seizoen 5 · Mandalore Arc",
+      "season": 5,
+      "dateTime": "2026-05-24T19:30:00",
+      "hallId": "zaal-1",
+      "posterUrl": "/afbeeldingen/season 5.jpg",
+      "price": 16,
+      "takenSeats": ["A1", "A2", "A3", "B1", "B2", "C5", "C6", "D10", "D11", "D12", "E1", "E2", "F3", "F4", "G7", "G8", "H1", "H2"],
+      "totalSeats": 96,
+      "category": "premiere"
+    },
+    {
+      "id": "scr-006",
+      "title": "De Verloren Missies",
+      "subtitle": "Seizoen 6 · Order 66 Arc",
+      "season": 6,
+      "dateTime": "2026-05-27T20:00:00",
+      "hallId": "zaal-3",
+      "posterUrl": "/afbeeldingen/season 6.jpg",
+      "price": 14,
+      "takenSeats": ["A4", "A5", "B6", "C2", "D4", "D8", "E1"],
+      "totalSeats": 40,
+      "category": "marathon"
+    },
+    {
+      "id": "scr-007",
+      "title": "De Slechte Batch",
+      "subtitle": "Seizoen 7 · Arc 1 (Afl. 1-4)",
+      "season": 7,
+      "dateTime": "2026-05-30T19:00:00",
+      "hallId": "zaal-2",
+      "posterUrl": "/afbeeldingen/season 7.webp",
+      "price": 18,
+      "takenSeats": ["A3", "A4", "A5", "B1", "B2", "C6", "C7", "C8", "D4", "D5", "E2", "E3", "F8", "F9"],
+      "totalSeats": 60,
+      "category": "premiere"
+    }
+  ]
+}

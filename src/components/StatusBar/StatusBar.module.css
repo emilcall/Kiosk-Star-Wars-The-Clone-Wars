@@ -1,0 +1,70 @@
+.statusBar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  background:
+    linear-gradient(90deg, var(--shadow-wash) 0%, var(--shadow-mid) 100%);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  color: var(--jedi-temple-light);
+}
+
+.brand {
+  display: grid;
+  grid-template-columns: 2.8rem 1fr;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.emblem {
+  width: 2.8rem;
+  height: 2.8rem;
+  filter: brightness(0) invert(0.85) sepia(0.2) saturate(0.5);
+  animation: emblem-pulse 3s ease-in-out infinite;
+}
+
+.emblemImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brandText {
+  display: grid;
+  gap: 0;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jedi-temple-light);
+}
+
+.subtitle {
+  font-size: var(--text-xs);
+  color: var(--plastoid-gloss);
+  letter-spacing: 0.05em;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.timerLow {
+  background: rgba(200, 48, 64, 0.2) !important;
+  border-color: var(--dathomir-skies) !important;
+  color: var(--dathomir-light) !important;
+  animation: low-pulse 0.8s ease-in-out infinite;
+}
+
+@keyframes low-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}

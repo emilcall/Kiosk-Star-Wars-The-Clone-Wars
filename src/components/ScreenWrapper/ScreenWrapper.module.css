@@ -1,0 +1,52 @@
+﻿.screen {
+  position: relative;
+  background:
+    var(--scratch-overlay),
+    linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-base) 60%, var(--bg-surface) 100%);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  flex: 1;
+  min-height: 0;
+}
+
+
+.corner {
+  position: absolute;
+  width: var(--corner-size);
+  height: var(--corner-size);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cornerTl {
+  top: var(--space-sm);
+  left: var(--space-sm);
+  border-top: var(--corner-weight) solid var(--accent-primary);
+  border-left: var(--corner-weight) solid var(--accent-primary);
+}
+
+.cornerTr {
+  top: var(--space-sm);
+  right: var(--space-sm);
+  border-top: var(--corner-weight) solid var(--accent-primary);
+  border-right: var(--corner-weight) solid var(--accent-primary);
+}
+
+.cornerBl {
+  bottom: var(--space-sm);
+  left: var(--space-sm);
+  border-bottom: var(--corner-weight) solid var(--accent-primary);
+  border-left: var(--corner-weight) solid var(--accent-primary);
+}
+
+.cornerBr {
+  bottom: var(--space-sm);
+  right: var(--space-sm);
+  border-bottom: var(--corner-weight) solid var(--accent-primary);
+  border-right: var(--corner-weight) solid var(--accent-primary);
+}

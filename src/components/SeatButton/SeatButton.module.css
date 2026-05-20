@@ -1,0 +1,52 @@
+﻿.seat {
+  width: 2.2rem;
+  height: 2.2rem;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  touch-action: manipulation;
+  flex-shrink: 0;
+}
+
+
+.seat--free {
+  background: rgba(91, 143, 168, 0.12);
+  border-color: var(--border-accent);
+  color: var(--captain-rex-blue);
+}
+
+.seat--free:hover,
+.seat--free:focus-visible {
+  background: var(--captain-rex-blue);
+  border-color: var(--captain-rex-blue);
+  color: #fff;
+  box-shadow: 0 0 0.8rem rgba(91, 143, 168, 0.5);
+}
+
+
+.seat--selected {
+  background: var(--christophsis-crystal);
+  border-color: var(--christophsis-crystal);
+  color: var(--shadow-wash);
+  box-shadow: 0 0 0.8rem rgba(92, 192, 208, 0.5);
+}
+
+.seat--selected:hover {
+  background: var(--rex-light);
+  border-color: var(--rex-light);
+}
+
+
+.seat--taken {
+  background: rgba(200, 48, 64, 0.1);
+  border-color: var(--border-danger);
+  color: var(--dathomir-skies);
+  cursor: not-allowed;
+  opacity: 0.5;
+}

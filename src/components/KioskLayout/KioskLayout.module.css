@@ -1,0 +1,54 @@
+﻿.scanlines {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0,
+      transparent 2px,
+      rgba(0, 0, 0, 0.03) 2px,
+      rgba(0, 0, 0, 0.03) 4px
+    );
+  animation: scanline-drift 8s linear infinite;
+}
+
+
+.kiosk {
+  width: 100%;
+  max-width: 56rem;
+  background:
+    var(--scratch-overlay),
+    linear-gradient(180deg, var(--jedi-temple) 0%, var(--jedi-temple-light) 40%, var(--jedi-temple) 100%);
+  border: 2px solid var(--border-accent);
+  border-radius: var(--radius-xl);
+  box-shadow:
+    var(--shadow-lg),
+    0 0 3rem rgba(91, 143, 168, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  padding: var(--space-lg);
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: var(--space-md);
+  min-height: calc(100dvh - 2 * var(--space-lg));
+}
+
+.kiosk::before {
+  content: '';
+  position: absolute;
+  inset: var(--space-xs);
+  border: 1px solid rgba(91, 143, 168, 0.1);
+  border-radius: calc(var(--radius-xl) - 2px);
+  pointer-events: none;
+}
+
+.pageContent {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}

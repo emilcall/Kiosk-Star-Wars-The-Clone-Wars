@@ -1,0 +1,140 @@
+﻿.deco {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  width: auto;
+  max-width: 45%;
+  object-fit: cover;
+  object-position: left center;
+  opacity: 0.07;
+  pointer-events: none;
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: var(--space-xs);
+}
+
+
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xl);
+  flex: 1;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.ringWrap {
+  position: relative;
+  width: 9rem;
+  height: 9rem;
+  display: grid;
+  place-items: center;
+}
+
+.successCircle {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #166534 0%, #052e16 100%);
+  border: 2px solid #22c55e;
+  box-shadow:
+    0 0 2rem rgba(34, 197, 94, 0.6),
+    inset 0 0 1.5rem rgba(34, 197, 94, 0.15);
+  transform: scale(0);
+  transform-origin: center;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  border-top-color: var(--captain-rex-blue);
+  border-right-color: rgba(91, 143, 168, 0.3);
+  animation: spin-cw 1.4s linear infinite;
+}
+
+.ringInner {
+  inset: 1rem;
+  border-top-color: var(--christophsis-crystal);
+  border-right-color: rgba(92, 192, 208, 0.3);
+  animation: spin-ccw 0.9s linear infinite;
+}
+
+@keyframes spin-cw {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes spin-ccw {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-360deg); }
+}
+
+.emblem {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: contain;
+  filter: brightness(0) saturate(0) opacity(0.5);
+  animation: emblem-pulse 2s ease-in-out infinite;
+}
+
+
+.progressTrack {
+  width: 100%;
+  max-width: 22rem;
+  height: 0.4rem;
+  background: rgba(91, 143, 168, 0.15);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--captain-rex-blue), var(--christophsis-crystal));
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 0.5rem rgba(92, 192, 208, 0.6);
+}
+
+.status {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+  min-height: 1.5em;
+  text-align: center;
+}
+
+.notice {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  text-align: center;
+  letter-spacing: 0.04em;
+  position: relative;
+  z-index: 1;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  animation: fade-in-up 0.4s ease both;
+}

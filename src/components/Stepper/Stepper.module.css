@@ -1,0 +1,116 @@
+﻿.stepper {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  background: linear-gradient(180deg, var(--shadow-wash) 0%, var(--shadow-mid) 100%);
+  border: 1px solid var(--border-accent);
+  clip-path: polygon(0.6rem 0, calc(100% - 0.6rem) 0, 100% 50%, calc(100% - 0.6rem) 100%, 0.6rem 100%, 0 50%);
+  padding: 2px;
+}
+
+.step {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-xs);
+  text-decoration: none;
+  color: var(--plastoid-gloss);
+  background: var(--shadow-wash);
+  position: relative;
+  transition: color 0.3s ease, background 0.3s ease;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 0.6rem) 0,
+    100% 50%,
+    calc(100% - 0.6rem) 100%,
+    0 100%,
+    0.6rem 50%
+  );
+}
+
+.step::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 15%;
+  right: 15%;
+  height: 2px;
+  background: transparent;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stepFirst {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 0.6rem) 0,
+    100% 50%,
+    calc(100% - 0.6rem) 100%,
+    0 100%
+  );
+}
+
+.stepLast {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0.6rem 50%
+  );
+}
+
+.step:hover {
+  color: var(--christophsis-crystal);
+  background: var(--shadow-mid);
+}
+
+
+.stepActive {
+  color: var(--text-on-accent);
+  background: linear-gradient(180deg, var(--captain-rex-blue), var(--rex-dark));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.stepActive::after {
+  background: var(--christophsis-crystal);
+  box-shadow: 0 0 0.6rem var(--christophsis-crystal);
+}
+
+
+.stepDone {
+  color: var(--naboo-light);
+  background: rgba(122, 138, 62, 0.15);
+}
+
+.stepDone::after {
+  background: var(--naboo-plains);
+  box-shadow: 0 0 0.3rem rgba(164, 180, 98, 0.4);
+}
+
+
+.icon {
+  font-size: var(--text-base);
+  line-height: 1;
+  opacity: 0.4;
+  transition: all 0.3s ease;
+}
+
+.stepActive .icon {
+  opacity: 1;
+  color: var(--christophsis-crystal);
+  filter: drop-shadow(0 0 0.4rem var(--christophsis-crystal));
+  animation: stepper-pulse 2s ease-in-out infinite;
+}
+
+.stepDone .icon {
+  opacity: 0.8;
+  color: var(--naboo-plains);
+}
+
+
+.label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
